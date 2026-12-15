@@ -1,5 +1,7 @@
 # E16 Live firmware (optional)
 
+> **E16 Live is not official OXI firmware.** It is an independent, community-made firmware built with OXI's open E16 SDK. OXI Instruments does not provide support for custom firmware: for questions about E16 Live, use this project's issues, not OXI's support. You can always go back to the official firmware: with the E16 switched off, hold encoders 15 and 16 and press Shift to enter bootloader mode, then install the official update. This works whatever firmware is installed.
+
 Custom firmware for the **OXI E16**, made for SeihQN 4x4, built with OXI Instruments' open [E16 SDK](https://github.com/OXI-Instruments/E16-SDK). Version **v39**.
 
 **Tested with the E16 Live firmware.** OXI's stock firmware should work with fewer extras on the rings and screen, but has not been tested yet.

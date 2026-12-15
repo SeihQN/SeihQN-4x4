@@ -154,7 +154,7 @@ The `firmware/` folder holds **E16 Live**, a custom firmware for the OXI E16, bu
 
 **Tested with the E16 Live firmware.** OXI's stock firmware should work with fewer extras on the rings and screen, but has not been tested yet.
 
-Flashing is reversible: the E16's bootloader always lets you go back to OXI's official firmware. Read [firmware/README.md](firmware/README.md) first.
+**E16 Live is not official OXI firmware**, and OXI Instruments does not support custom firmware: please ask questions about it here, not at OXI. Flashing is reversible: with the E16 switched off, hold encoders 15 and 16 and press Shift to enter bootloader mode, then install OXI's official update; this works whatever firmware is installed. Read [firmware/README.md](firmware/README.md) first.
 
 ## Known limits
 
