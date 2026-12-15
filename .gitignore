@@ -1,0 +1,40 @@
+# backups
+*.before-*
+*.before
+*.prev
+*.bak
+
+# written by the script next to itself (per install, private)
+tablet_code.txt
+tablet_settings.json
+controller_local.json
+e16_orientation.json
+songrows_settings.json
+clock_selector.json
+set_overview.json
+dev_task.json
+dev_result.json
+movelog/
+
+# Live sets, logs
+*.als
+!demo/SeihQN 4x4 Demo.als
+*.log
+
+# firmware build output and the SDK / compiler (fetched separately)
+firmware/build/
+firmware/e16_live_fw/build/
+firmware/E16-SDK/
+firmware/toolchain/
+firmware/.venv/
+firmware/e16_live_fw/.venv/
+*.elf
+*.map
+*.hex
+*.syx
+
+# Python / macOS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
